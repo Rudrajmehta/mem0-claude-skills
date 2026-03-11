@@ -6,7 +6,7 @@ Persistent, intelligent memory for Claude Code powered by [mem0](https://mem0.ai
 
 ```bash
 # Install (10 seconds)
-curl -fsSL https://raw.githubusercontent.com/mem0ai/mem0-claude-skills/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rudrajmehta/mem0-claude-skills/main/install.sh | bash
 
 # Setup (30 seconds — in Claude Code)
 /memory setup
@@ -127,7 +127,7 @@ Share these two commands with your team:
 
 ```bash
 # 1. Install the skill
-curl -fsSL https://raw.githubusercontent.com/mem0ai/mem0-claude-skills/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Rudrajmehta/mem0-claude-skills/main/install.sh | bash
 
 # 2. In Claude Code
 /memory setup

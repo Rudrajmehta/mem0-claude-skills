@@ -2,7 +2,7 @@
 # mem0 Memory Skill for Claude Code — One-line installer
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/mem0ai/mem0-claude-skills/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Rudrajmehta/mem0-claude-skills/main/install.sh | bash
 #
 # Or clone and run locally:
 #   bash install.sh
@@ -10,7 +10,7 @@
 set -e
 
 SKILL_DIR="$HOME/.claude/skills/memory"
-REPO_URL="https://github.com/mem0ai/mem0-claude-skills"
+REPO_URL="https://github.com/Rudrajmehta/mem0-claude-skills"
 BRANCH="main"
 
 echo ""
